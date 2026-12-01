@@ -31,12 +31,14 @@ function PlayerController:update(dt)
 
 	if love.keyboard.isDown("e") and self.shootCooldown == 0 then
 		local position = self._gameObject.transform.position
-		local direction = Vector2.new(x, y)
+		local mouseX, mouseY = love.mouse.getPosition()
+		local direction = Vector2.new(mouseX - position.x - 16, mouseY - position.y - 16)
+
 		if direction:magnitude() == 0 then
 			direction = Vector2.new(0, -1)
 		end
 
-		local projectile = Projectile.new(500, direction, position.x, position.y)
+		local projectile = Projectile.new(500, direction, position.x + 12, position.y + 12)
 		local scene = SceneManager.currentScene
 		if scene then
 			scene:addObject(projectile)
@@ -51,6 +53,7 @@ function PlayerController:update(dt)
 
 	local magnitude = math.sqrt(x * x + y * y)
 	local position = self._gameObject.transform.position
+
 	position.x = position.x + x / magnitude * self.speed * dt
 	position.y = position.y + y / magnitude * self.speed * dt
 end

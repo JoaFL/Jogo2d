@@ -3,6 +3,7 @@ local BehaviorObject = require "src.core.classes.BehaviorObject"
 ---@class SceneManager : BehaviorObject
 ---@field currentScene Scene
 local SceneManager = BehaviorObject:extends()
+SceneManager.active = true
 SceneManager.currentScene = nil
 
 ---@param scene Scene
