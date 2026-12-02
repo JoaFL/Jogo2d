@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>0</x>
+      <y>0</y>
+      <w>230</w>
+      <h>270</h>
+    </coordinates>
+    <panel_attributes>_Object_
+--
++ uniqueId: integer
++ attributes: table&lt;string, any&gt;
+- _isDestroyed: boolean
+- _className: Enums.Classes
+- _superClass: Object
+--
++ new(): Object
++ getClassName(): string
++ setAttribute(key, value): void
++ getAttribute(key): any?
++ getAttributes(): table&lt;string, any&gt;
++ isA(className): boolean
++ extends(self): Object
++ destroy(): void
++ onDestroy(): void
++ init(): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>230</x>
+      <y>290</y>
+      <w>240</w>
+      <h>110</h>
+    </coordinates>
+    <panel_attributes>_Component : BehaviorObject_
+--
+- _gameObject: GameObject
+- _superClass: BehaviorObject
+--
++ new(class): Component
++ setGameObject(gameObject): void
++ getGameObject(): GameObject?</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>480</x>
+      <y>20</y>
+      <w>280</w>
+      <h>210</h>
+    </coordinates>
+    <panel_attributes>_GameObject : BehaviorObject_
+--
++ visible: boolean
++ transform: Transform
+- _components: Component[]
+- _children: GameObject[]
+- _superClass: BehaviorObject
+--
++ new(class): void
++ update(dt): void
++ draw(): void
++ addComponent(component): Component
++ hasComponent(component): boolean
++ getComponent(className): Component?</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>0</x>
+      <y>290</y>
+      <w>190</w>
+      <h>130</h>
+    </coordinates>
+    <panel_attributes>_Vector2 : Object_
+--
++ x: number
++ y: number
+--
++ new(x, y): Vector2
++ magnitude(): number
++ normalized(): Vector2
+- operation(a, b, op): Vector2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>260</x>
+      <y>90</y>
+      <w>210</w>
+      <h>110</h>
+    </coordinates>
+    <panel_attributes>_BehaviorObject : Object_
+--
++ active: boolean
+- _superClass Object
+--
++ new(class): BehaviorObject
++ update(dt): void
++ draw(): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>480</x>
+      <y>290</y>
+      <w>240</w>
+      <h>100</h>
+    </coordinates>
+    <panel_attributes>_Transform : Component_
+--
++ position: Vector2
++ rotation: integer
++ scale: Vector2
+--
++ new(): Transform</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>0</x>
+      <y>430</y>
+      <w>260</w>
+      <h>160</h>
+    </coordinates>
+    <panel_attributes>_Scene : BehaviorObject_
+--
++ gameObjects GameObject[]
+--
++ new(): Scene
++ update(dt): void
++ draw(): void
++ addObject(gameObject): void
++ findFirstWhichIsA(className): Object?
++ getAllWhichIsA(className): Object[]
++ removeObject(uniqueId): void
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>780</x>
+      <y>20</y>
+      <w>260</w>
+      <h>290</h>
+    </coordinates>
+    <panel_attributes>_AnimatedSprite : Component_
+--
++ animations: table&lt;string, Animation&gt;
+- _superClass: Component
+- _transform: Transform
+- _currentAnimation: string?
+- _timer: number
+- _currentFrame: integer
+- _isPlaying: boolean
+--
++ new(animations): AnimatedSprite
++ addAnimation(name, animation): void
++ play(name): void
++ resume()
++ pause()
++ stop()
++ init()
++ update(dt)
++ draw(x, y, r, sx, sy)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>290</x>
+      <y>430</y>
+      <w>380</w>
+      <h>110</h>
+    </coordinates>
+    <panel_attributes>_Animation_
+--
++ frames: (love.Image|Frame)[]
++ delay: number
++ loop: boolean
++ callbacks: function[]?
+--
++ Animation.new(frames, delay, loop, callbacks): Animation</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>690</x>
+      <y>430</y>
+      <w>230</w>
+      <h>80</h>
+    </coordinates>
+    <panel_attributes>_Frame_
+--
++ image love.Image
++ quad: love.Quad
+--
++ Frame.new(image, quad): Frame</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>
