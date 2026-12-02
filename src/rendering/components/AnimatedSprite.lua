@@ -85,7 +85,7 @@ function AnimatedSprite:update(dt)
 	end
 end
 
-function AnimatedSprite:draw()
+function AnimatedSprite:draw(x, y, r, sx, sy)
 	local currentAnimation = self.animations[self._currentAnimation]
 	if not currentAnimation then
 		return
@@ -98,11 +98,11 @@ function AnimatedSprite:draw()
 		love.graphics.draw(
 			sprite.image,
 			sprite.quad,
-			transform.position.x,
-			transform.position.y,
-			transform.rotation,
-			transform.scale.x,
-			transform.scale.y
+			x or transform.position.x,
+			y or transform.position.y,
+			transform and transform.rotation or r,
+			transform and transform.scale and transform.scale.x or sx,
+			transform and transform.scale.y and transform.scale.y or sy
 		)
 	else
 		---@cast sprite love.Image
