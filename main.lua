@@ -148,7 +148,7 @@ function love.draw()
 
 	love.graphics.setColor(1, 1, 1)
 	love.graphics.draw(trees, -10, 0, 0, 0.9, 1.3)
-	love.graphics.print(string.format("Score: %d   Lives: %d", score, lives), 12, 12)
+	love.graphics.print(string.format("Pontos: %d   Vidas: %d", score, lives), 12, 12)
 	love.graphics.print("Mover: WASD/Setas, Tiro: E", 12, height - 24)
 
 	if gameOver then
