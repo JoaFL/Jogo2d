@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <diagram program="umlet" version="15.1">
-  <zoom_level>10</zoom_level>
+  <zoom_level>8</zoom_level>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>0</x>
-      <y>0</y>
-      <w>230</w>
-      <h>270</h>
+      <x>432</x>
+      <y>8</y>
+      <w>192</w>
+      <h>224</h>
     </coordinates>
     <panel_attributes>_Object_
 --
@@ -32,10 +32,10 @@
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>230</x>
-      <y>290</y>
-      <w>240</w>
-      <h>110</h>
+      <x>432</x>
+      <y>456</y>
+      <w>192</w>
+      <h>96</h>
     </coordinates>
     <panel_attributes>_Component : BehaviorObject_
 --
@@ -50,10 +50,10 @@
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>480</x>
-      <y>20</y>
-      <w>280</w>
-      <h>210</h>
+      <x>88</x>
+      <y>368</y>
+      <w>232</w>
+      <h>176</h>
     </coordinates>
     <panel_attributes>_GameObject : BehaviorObject_
 --
@@ -74,10 +74,10 @@
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>0</x>
-      <y>290</y>
-      <w>190</w>
-      <h>130</h>
+      <x>168</x>
+      <y>80</y>
+      <w>160</w>
+      <h>104</h>
     </coordinates>
     <panel_attributes>_Vector2 : Object_
 --
@@ -93,10 +93,10 @@
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>260</x>
-      <y>90</y>
-      <w>210</w>
-      <h>110</h>
+      <x>448</x>
+      <y>272</y>
+      <w>168</w>
+      <h>96</h>
     </coordinates>
     <panel_attributes>_BehaviorObject : Object_
 --
@@ -111,10 +111,10 @@
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>480</x>
-      <y>290</y>
-      <w>240</w>
-      <h>100</h>
+      <x>456</x>
+      <y>656</y>
+      <w>192</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>_Transform : Component_
 --
@@ -128,10 +128,10 @@
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>0</x>
-      <y>430</y>
-      <w>260</w>
-      <h>160</h>
+      <x>704</x>
+      <y>384</y>
+      <w>216</w>
+      <h>136</h>
     </coordinates>
     <panel_attributes>_Scene : BehaviorObject_
 --
@@ -150,10 +150,10 @@
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>780</x>
-      <y>20</y>
-      <w>260</w>
-      <h>290</h>
+      <x>120</x>
+      <y>616</y>
+      <w>216</w>
+      <h>240</h>
     </coordinates>
     <panel_attributes>_AnimatedSprite : Component_
 --
@@ -179,10 +179,10 @@
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>290</x>
-      <y>430</y>
-      <w>380</w>
-      <h>110</h>
+      <x>672</x>
+      <y>120</y>
+      <w>320</w>
+      <h>96</h>
     </coordinates>
     <panel_attributes>_Animation_
 --
@@ -197,10 +197,10 @@
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>690</x>
-      <y>430</y>
-      <w>230</w>
-      <h>80</h>
+      <x>712</x>
+      <y>16</y>
+      <w>192</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes>_Frame_
 --
@@ -209,5 +209,82 @@
 --
 + Frame.new(image, quad): Frame</panel_attributes>
     <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>320</x>
+      <y>120</y>
+      <w>128</w>
+      <h>24</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>140.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>512</x>
+      <y>224</y>
+      <w>24</w>
+      <h>64</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>312</x>
+      <y>312</y>
+      <w>152</w>
+      <h>152</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>170.0;10.0;10.0;170.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>328</x>
+      <y>544</y>
+      <w>120</w>
+      <h>152</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>130.0;10.0;10.0;170.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>512</x>
+      <y>544</y>
+      <w>48</w>
+      <h>128</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;40.0;140.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>608</x>
+      <y>312</y>
+      <w>112</w>
+      <h>152</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;120.0;170.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>520</x>
+      <y>360</y>
+      <w>24</w>
+      <h>112</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;120.0</additional_attributes>
   </element>
 </diagram>
