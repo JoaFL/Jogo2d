@@ -3,8 +3,8 @@ local Player = require("src.game.classes.Player")
 local Scene = require("src.core.classes.Scene")
 local SceneManager = require("src.game.classes.SceneManager")
 local AnimatedSprite = require("src.rendering.components.AnimatedSprite")
-local Frame          = require("src.rendering.classes.Frame")
-local Animation      = require("src.rendering.classes.Animation")
+local Frame = require("src.rendering.classes.Frame")
+local Animation = require("src.rendering.classes.Animation")
 
 local ENEMY_SIZE = 32
 
